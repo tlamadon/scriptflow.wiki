@@ -18,7 +18,8 @@ my_file.exists()
 # get a list of files with glob
 list(path.glob('*.txt'))
 
-
-
+# replace filename or file extension
+path.with_name('bye')
+path.with_suffix('.tex')
 
 ```
