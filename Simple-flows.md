@@ -20,7 +20,7 @@ The `bag` command allows to express that `A` and `B` can be run concurrently (in
 
 # Split 
 
-Let's say we have a task generates 10 files that can then be processed concurently by other tasks.
+Let's say we have a task that generates 10 files that can then be processed concurrently by other tasks.
 
 ```python
 # we run the first task
